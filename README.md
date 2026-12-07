@@ -1,6 +1,6 @@
-# Bare-Bones UPI Wallet Backend
+# Payments Wallet Backend
 
-A high-performance, ACID-compliant, double-entry UPI digital wallet backend built with **PostgreSQL 16**, **FastAPI**, and **`psycopg` (v3)** using raw SQL (no ORM). Currency is stored as `BIGINT` minor units (paise) in `INR`.
+A high-performance, ACID-compliant, double-entry digital wallet backend built with **PostgreSQL 16**, **FastAPI**, and **`psycopg` (v3)** using raw SQL (no ORM). Currency is stored as `BIGINT` minor units (paise) in Indian rupees or `INR`.
 
 ---
 
